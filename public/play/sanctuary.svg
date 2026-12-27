@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 510" width="1080" height="510" fill="none">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#101531"/>
+      <stop offset=".55" stop-color="#424267"/>
+      <stop offset="1" stop-color="#b57d79"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".25" y2="1">
+      <stop stop-color="#6778b2"/>
+      <stop offset=".55" stop-color="#e7a17e"/>
+      <stop offset="1" stop-color="#ffdf9f"/>
+    </linearGradient>
+    <linearGradient id="boards" x2="0" y2="1">
+      <stop stop-color="#966969"/>
+      <stop offset=".55" stop-color="#664f62"/>
+      <stop offset="1" stop-color="#292541"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffcd91" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#f69060" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="projection">
+      <stop stop-color="#c3c1ff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#828dfd" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="panels" width="18" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 0v10" stroke="#080e27" stroke-opacity=".2" stroke-width="3"/>
+    </pattern>
+    <g id="window">
+      <path d="M-32 0v-139q0-32 32-57 32 25 32 57V0z" fill="url(#glass)" stroke="#181b37" stroke-width="9"/>
+      <path d="M-30-134 0-165l30 31M-30-72 0-103l30 31M-30-15 0-46l30 31" stroke="#f6d59e" stroke-width="2"/>
+      <path d="M-30-115H30M-30-55H30M0-192V0M-15-176V0M15-176V0" stroke="#533954" stroke-width="3"/>
+      <path d="M-40 0H40" stroke="#161831" stroke-width="11"/>
+    </g>
+    <g id="lamp">
+      <path d="M0-150V0" stroke="#080e20" stroke-width="3"/>
+      <ellipse cy="10" rx="60" ry="61" fill="url(#light)"/>
+      <path d="M-9 0H9V24H-9Z" fill="#ffdb9c"/>
+      <path d="M-11 0 0-9 11 0Z" fill="#171b30"/>
+      <path d="M-9 3V24H9V3" stroke="#553a4d" stroke-width="2"/>
+    </g>
+    <g id="side">
+      <path d="M0 0h125l85 100v260L0 405Z" fill="#151934"/>
+      <path d="M0 22l193 94v224L0 380Z" fill="#2b2c4f"/>
+      <path d="M-50 112 356-16M-40 163 530-12" stroke="#0c1024" stroke-width="15"/>
+      <path d="M-40 173 530-2" stroke="#6d5772" stroke-width="3"/>
+      <path d="M0 240 540 0" stroke="#0b1021" stroke-width="14"/>
+      <path d="M0 248 540 8" stroke="#b18786" stroke-opacity=".44" stroke-width="3"/>
+      <path d="M193 116v244M94 146v225" stroke="#10152d" stroke-width="14"/>
+      <use xlink:href="#window" transform="translate(45 348) scale(.8 .93)"/>
+      <use xlink:href="#window" transform="translate(143 329) scale(.72 .83)"/>
+      <use xlink:href="#window" transform="translate(236 310) scale(.62 .76)"/>
+      <path d="M20 292 438 409H265L20 343ZM119 265 512 398H352L119 325Z" fill="#ffd392" opacity=".085"/>
+      <use xlink:href="#lamp" transform="translate(93 103)"/>
+      <use xlink:href="#lamp" transform="translate(190 78) scale(.75)"/>
+      <use xlink:href="#lamp" transform="translate(268 52) scale(.55)"/>
+      <ellipse cx="228" cy="331" rx="154" ry="139" fill="url(#light)" opacity=".63"/>
+    </g>
+    <g id="mic" stroke="#171933" stroke-linecap="round">
+      <path d="M0 0v-68m-13 68L0-9 13 0M-9-57l29-26" stroke-width="3"/>
+      <path d="m16-80 9-7" stroke-width="6"/>
+    </g>
+    <g id="person" fill="currentColor">
+      <path d="M-26 46q0-15 6-19l13-6v-9H7v9l13 6q6 4 6 19Z"/>
+      <ellipse rx="13" ry="17"/>
+    </g>
+    <g id="row">
+      <use xlink:href="#person"/>
+      <use xlink:href="#person" transform="translate(42 6) scale(.85)"/>
+      <use xlink:href="#person" transform="translate(90 -3) scale(1.1)"/>
+      <use xlink:href="#person" transform="translate(143 9)"/>
+      <use xlink:href="#person" transform="translate(179 2) scale(.9)"/>
+      <circle cx="177" cy="-10" r="9" fill="currentColor"/>
+      <use xlink:href="#person" transform="translate(228 -4) scale(1.1)"/>
+    </g>
+    <g id="pews">
+      <use xlink:href="#row" transform="translate(36 410)"/>
+      <use xlink:href="#row" transform="translate(304 410) scale(.85)"/>
+      <use xlink:href="#row" transform="translate(577 411) scale(.86)"/>
+      <use xlink:href="#row" transform="translate(837 406)"/>
+      <path d="M0 440h1080v72H0Z" fill="currentColor"/>
+    </g>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h1080v510H0Z"/>
+  <path fill="url(#panels)" d="M0 0h1080v360H0Z"/>
+  <ellipse cx="540" cy="205" rx="385" ry="260" fill="url(#projection)"/>
+  <use xlink:href="#side"/>
+  <use xlink:href="#side" transform="translate(1080 0) scale(-1 1)"/>
+  <path d="M0 388 192 350H888L1080 388V510H0Z" fill="url(#boards)"/>
+  <path d="M122 376h836l18 11H104Zm-30 18h896l22 13H70Zm-34 20h964l30 17H28Z" fill="#2d233b"/>
+  <path d="M122 376h836M92 394h896M58 414h964" stroke="#f6b68e" stroke-width="2" opacity=".67"/>
+  <rect x="258" y="60" width="564" height="270" rx="5" fill="#13152c" stroke="#6c6584" stroke-width="2"/>
+  <path d="M106 364h167v-39l-159-20q-8-1-8 8ZM122 363v15m133-15v9" stroke="#11152c" stroke-width="7" fill="#181b36"/>
+  <path d="m110 307 160 20" stroke="#d9967e" stroke-width="2"/>
+  <use xlink:href="#mic" transform="translate(302 374) scale(.8)"/>
+  <use xlink:href="#mic" transform="translate(773 374) scale(-.82 .82)"/>
+  <path d="M846 370v-43m-13 44 13-9 13 9M810 300h72l-9 37h-54Z" stroke="#15172f" stroke-width="5" fill="#282338"/>
+  <path d="m327 388 8-30h75l16 30Zm327 0 16-30h75l8 30Z" fill="#191930"/>
+  <path d="M335 358h75m260 0h75" stroke="#b47978" stroke-width="2"/>
+  <use xlink:href="#pews" color="#2c2946"/>
+  <use xlink:href="#pews" color="#191b37" transform="translate(-168 -143) scale(1.4)"/>
+  <use xlink:href="#pews" color="#0a1025" transform="translate(-350 -311) scale(1.9)"/>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 510" width="1080" height="510">
+  <defs>
+    <linearGradient id="hall" x2="0" y2="1">
+      <stop stop-color="#0e1634"/><stop offset=".66" stop-color="#376076"/><stop offset="1" stop-color="#e0a776"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#bdfff8" stop-opacity=".44"/><stop offset="1" stop-color="#96cff9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="deck" x2="0" y2="1">
+      <stop stop-color="#4a6274"/><stop offset=".4" stop-color="#172641"/><stop offset="1" stop-color="#0c1026"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#f3ffff"/><stop offset=".15" stop-color="#60ddff" stop-opacity=".77"/><stop offset="1" stop-color="#4789eb" stop-opacity="0"/>
+    </radialGradient>
+    <g id="spot">
+      <path d="M-12 0h24l100 410h-220Z" fill="url(#beam)"/>
+      <circle r="86" fill="url(#aura)"/>
+      <ellipse rx="15" ry="9" fill="#dcffff"/>
+    </g>
+    <g id="row" fill="currentColor">
+      <path d="M0 0v-10q0-10 19-11t19 11V0m2 0v-14q0-10 19-11t19 11V0m1 0v-8q0-10 16-11t16 11V0m1 0v-10q0-12 20-12t20 12V0Z"/>
+      <ellipse cx="19" cy="-30" rx="10" ry="13"/><ellipse cx="59" cy="-36" rx="11" ry="14"/>
+      <ellipse cx="95" cy="-27" rx="9" ry="12"/><ellipse cx="132" cy="-32" rx="12" ry="14"/>
+    </g>
+    <g id="side">
+      <path d="M0 20 350 94v145L0 272Z" fill="#202f4d"/>
+      <path d="M0 55 300 114M0 132l300 28M0 240l300-19" stroke="#b2c4c8" stroke-width="3" opacity=".5"/>
+      <path d="M35 43v202m94-180v172m79-161v158" stroke="#121c35" stroke-width="14"/>
+      <use xlink:href="#row" color="#111e36" transform="translate(-25 210)"/>
+      <use xlink:href="#row" color="#14213c" transform="translate(125 205) scale(.9)"/>
+      <path d="M0 198 281 182v34L0 236Z" fill="#101930"/>
+      <path d="M0 199 282 183M0 232l282-20" stroke="#f6c789" stroke-width="3"/>
+      <use xlink:href="#spot" transform="translate(97 65) rotate(-23)"/>
+      <use xlink:href="#spot" transform="translate(330 21) rotate(17) scale(.8)"/>
+      <use xlink:href="#row" color="#293950" transform="translate(0 277)"/>
+      <use xlink:href="#row" color="#293950" transform="translate(150 277)"/>
+      <use xlink:href="#row" color="#192841" transform="translate(-68 307) scale(1.27)"/>
+      <use xlink:href="#row" color="#192841" transform="translate(122 307) scale(1.27)"/>
+      <use xlink:href="#row" color="#10172e" transform="translate(-24 361) scale(1.65)"/>
+      <use xlink:href="#row" color="#10172e" transform="translate(220 361) scale(1.65)"/>
+    </g>
+    <pattern id="octave" patternUnits="userSpaceOnUse" width="175" height="100">
+      <path d="M0 0H175V100H0Z" fill="#c5cede"/>
+      <path d="M0 0v100M25 0v100M50 0v100M75 0v100M100 0v100M125 0v100M150 0v100" stroke="#162439" stroke-width="2"/>
+      <path d="M25 0v58M50 0v58M100 0v58M125 0v58M150 0v58" stroke="#0b112b" stroke-width="16"/>
+    </pattern>
+  </defs>
+  <path fill="url(#hall)" d="M0 0h1080v396H0Z"/>
+  <path d="M0 11h1080M0 41h1080M475 0v97M605 0v97" stroke="#070d1e" stroke-width="8"/>
+  <use xlink:href="#side"/><use xlink:href="#side" transform="translate(1080 0) scale(-1 1)"/>
+  <path d="M0 341h1080v169H0Z" fill="url(#deck)"/>
+  <rect x="239" y="58" width="602" height="298" rx="12" stroke="#8496a2" stroke-width="3" fill="#0b1122"/>
+  <rect x="251" y="70" width="578" height="272" rx="4" fill="#020506"/>
+  <circle fill="#7bffde" cx="805" cy="349" r="2.6"/>
+  <path d="M54 450V285L183 99" stroke="#0a1022" fill="none" stroke-width="12"/>
+  <g transform="translate(177 109) rotate(-34)">
+    <rect x="-54" y="-10" width="105" height="22" rx="9" fill="#101429"/>
+    <rect x="25" y="-19" width="50" height="39" rx="18" fill="#516683" stroke="#12182f" stroke-width="4"/>
+    <path d="M49-19v39" stroke="#122440" stroke-width="5"/>
+  </g>
+  <g transform="translate(20 407) rotate(-2 540 44)">
+    <rect width="1040" height="174" fill="#101429" rx="14" stroke="#658296" stroke-width="3"/>
+    <rect x="389" y="10" width="101" height="26" rx="3" fill="#247485"/>
+    <path stroke="#8fe4e5" stroke-width="7" stroke-dasharray="15 8" d="M508 16h128m-128 15h70"/>
+    <path stroke="#f4b578" stroke-width="8" stroke-dasharray="15 8" d="M665 16h78"/>
+    <rect x="26" width="988" height="100" transform="translate(0 46)" fill="url(#octave)"/>
+  </g>
+</svg>
