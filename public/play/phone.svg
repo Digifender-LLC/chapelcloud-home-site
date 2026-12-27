@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 720" width="1080" height="720">
+  <defs>
+    <linearGradient id="room" x2=".72" y2="1">
+      <stop stop-color="#13203e"/><stop offset=".53" stop-color="#3b405b"/><stop offset="1" stop-color="#18243d"/>
+    </linearGradient>
+    <radialGradient id="lamp">
+      <stop stop-color="#ffda9c"/><stop offset=".3" stop-color="#f2945a" stop-opacity=".66"/><stop offset="1" stop-color="#c87358" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x2=".8" y2="1">
+      <stop stop-color="#a7a9c3"/><stop offset=".18" stop-color="#444055"/><stop offset=".44" stop-color="#a1aebe"/>
+      <stop offset=".8" stop-color="#1b2033"/><stop offset="1" stop-color="#937b8c"/>
+    </linearGradient>
+    <linearGradient id="palm" x1=".7" y1=".1" x2=".3" y2="1">
+      <stop stop-color="#a9534d"/><stop offset=".28" stop-color="#f1986d"/><stop offset=".61" stop-color="#cb705b"/><stop offset="1" stop-color="#783550"/>
+    </linearGradient>
+    <linearGradient id="thumb" x1=".8" y1="0" x2=".22" y2="1">
+      <stop stop-color="#ffcca0"/><stop offset=".29" stop-color="#f69c76"/><stop offset=".7" stop-color="#cc6d5d"/><stop offset="1" stop-color="#a75151"/>
+    </linearGradient>
+    <linearGradient id="sleeve" x1="0" y1="0" x2=".3" y2="1">
+      <stop stop-color="#53678a"/><stop offset=".2" stop-color="#36446b"/><stop offset="1" stop-color="#151f40"/>
+    </linearGradient>
+    <clipPath id="bezel">
+      <path clip-rule="evenodd" d="M0 0H1080V720H0Z M218 180H862Q914 180 914 232V488Q914 540 862 540H218Q166 540 166 488V232Q166 180 218 180Z"/>
+    </clipPath>
+    <g id="grip">
+      <path fill="url(#palm)" d="M-30 523 24 394Q45 340 72 294L143 166Q159 139 195 136L285 130Q313 130 313 154L290 201 200 266 250 485 330 548Q307 595 253 625L197 720H0Z"/>
+      <path fill="#9c4e51" d="M124 337Q116 283 174 216L188 376 312 518 319 559Q298 584 251 589L148 490Z"/>
+      <path fill="#ffc097" d="M65 311 143 166Q158 139 195 136L285 130Q304 130 310 143Q295 135 278 136L193 143Q165 146 153 169Z"/>
+    </g>
+    <g id="hand">
+      <path fill="url(#palm)" d="M-18 531 63 368Q76 341 89 329L126 376Q137 439 177 509L244 560Q235 604 194 624L140 722H-20Z"/>
+      <path fill="#5c263f" opacity=".52" d="M145 285Q171 262 203 298C221 331 180 400 170 435L155 479 126 393Z"/>
+      <path fill="url(#thumb)" d="M36 460Q51 397 91 345L145 282C175 247 213 276 198 321L164 402Q151 430 162 470C176 509 212 523 231 562L83 561Z"/>
+      <path fill="#ffccb0" d="M151 326Q147 320 153 309L174 277Q193 276 194 295L186 322Q178 339 151 326Z"/>
+      <path fill="none" stroke="#ae5751" stroke-width="4" stroke-linecap="round" d="M132 366q6 7 19 8m-26 3q5 5 16 7M86 458q45 13 61 55" opacity=".68"/>
+      <path fill="url(#sleeve)" d="M-10 482Q87 492 226 615L172 726H-10Z"/>
+      <path fill="none" d="M-10 514Q84 526 212 646" stroke="#172442" stroke-width="7" opacity=".45"/>
+    </g>
+  </defs>
+  <g clip-path="url(#bezel)">
+    <rect width="1080" height="720" fill="url(#room)"/>
+    <circle cx="943" cy="146" r="295" fill="url(#lamp)"/>
+    <path fill="#ffdb9b" opacity=".6" d="M875 50h146l43 130H833Z"/>
+    <path stroke="#f7bd8e" stroke-width="10" d="M949 180v121" opacity=".55"/>
+    <path fill="#171d38" opacity=".58" d="M0 49h215v312H0Z"/>
+    <path stroke="#7f80a7" stroke-width="8" opacity=".25" d="M91 39v289M0 210h255"/>
+    <circle cx="42" cy="152" r="24" fill="#b8bff6" opacity=".3"/>
+    <circle cx="161" cy="86" r="11" fill="#efe4cc" opacity=".5"/>
+    <use xlink:href="#grip"/><use xlink:href="#grip" transform="translate(1080) scale(-1 1)"/>
+    <path stroke="#a1a2af" stroke-width="8" stroke-linecap="round" d="M302 156h62m21 0h60m266 408h104"/>
+    <rect x="143" y="156" width="794" height="408" rx="77" fill="url(#rim)" stroke="#0a101d" stroke-width="3"/>
+    <rect x="150" y="163" width="780" height="394" rx="70" fill="#080a13"/>
+  </g>
+  <rect x="176" y="319" width="21" height="82" rx="10.5" fill="#070910"/>
+  <circle cx="186.5" cy="335" r="6" fill="#171c36"/><circle cx="188" cy="333" r="2" fill="#51618b"/>
+  <rect x="459" y="528" width="162" height="5" rx="2.5" fill="#fff" opacity=".68"/>
+  <use xlink:href="#hand"/><use xlink:href="#hand" transform="translate(1080) scale(-1 1)"/>
+</svg>

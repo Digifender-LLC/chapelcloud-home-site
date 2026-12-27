@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 510" width="1080" height="510">
+  <defs>
+    <linearGradient id="curtain" x2=".8" y2="1">
+      <stop stop-color="#171933"/><stop offset=".38" stop-color="#4a294c"/><stop offset=".7" stop-color="#925161"/><stop offset="1" stop-color="#1d2646"/>
+    </linearGradient>
+    <radialGradient id="warm">
+      <stop stop-color="#fff3b4"/><stop offset=".14" stop-color="#ffc174" stop-opacity=".65"/><stop offset="1" stop-color="#df6360" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wood" x2=".85" y2="1">
+      <stop stop-color="#fff3bd"/><stop offset=".23" stop-color="#fdd18c"/><stop offset=".75" stop-color="#c55b37"/><stop offset="1" stop-color="#79364a"/>
+    </linearGradient>
+    <linearGradient id="wash" x2=".15" y2="1">
+      <stop stop-color="#f7b795" stop-opacity=".38"/><stop offset="1" stop-color="#f9a278" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="frets" width="25" height="50" patternUnits="userSpaceOnUse">
+      <rect width="25" height="50" fill="#301c2a"/><path d="M1 0v50" stroke="#e6ae87" stroke-width="2"/>
+    </pattern>
+    <g id="bulb">
+      <circle r="88" fill="url(#warm)"/><circle r="10" fill="#ffdfa4"/>
+    </g>
+    <g id="lights">
+      <use xlink:href="#bulb"/><use xlink:href="#bulb" x="122"/><use xlink:href="#bulb" x="244"/>
+    </g>
+    <path id="body" d="M0-77C-59-115-106-94-135-114-211-169-315-125-318-12-322 117-219 161-138 112-100 88-58 114 0 77Q48 43 39 0T0-77"/>
+  </defs>
+  <rect width="1080" height="510" fill="url(#curtain)"/>
+  <path d="M10-30 350 472h243L176-22Zm900 0L539 440h332L1030-30Z" fill="url(#wash)"/>
+  <path d="M0 55Q540 192 1080 16" fill="none" stroke="#381f3f" stroke-width="4"/>
+  <use xlink:href="#lights" transform="translate(31 68) rotate(11)"/>
+  <use xlink:href="#lights" transform="translate(426 118) rotate(-1)"/>
+  <use xlink:href="#lights" transform="translate(783 97) rotate(-11)"/>
+  <g opacity=".66" fill="#2a2039" stroke="#39213d" stroke-width="6">
+    <path d="M734 205v222m243-256v279"/>
+    <ellipse cx="980" cy="176" rx="97" ry="12" transform="rotate(-8 980 176)" fill="#d98a64"/>
+    <ellipse cx="737" cy="209" rx="89" ry="11" transform="rotate(8 737 209)" fill="#d98a64"/>
+    <rect x="774" y="245" width="105" height="83" rx="13"/>
+    <rect x="891" y="233" width="108" height="88" rx="13"/>
+    <circle cx="875" cy="429" r="127" stroke="#b37666" stroke-width="12"/>
+  </g>
+  <g transform="translate(447 249) rotate(-25)">
+    <use xlink:href="#body" transform="translate(-15 15)" fill="#421c2c"/>
+    <use xlink:href="#body" fill="url(#wood)" stroke="#feda9b" stroke-width="4"/>
+    <circle cx="-92" r="55" fill="#603129" stroke="#8d4a30" stroke-width="3"/>
+    <circle cx="-92" r="49" fill="#1d1426" stroke="#ffd998" stroke-width="5"/>
+    <path d="M-211-52h25v104h-25Z" fill="#352032"/>
+    <path d="M-42-24h388v48H-42Z" fill="url(#frets)" stroke="#fcc487" stroke-width="3"/>
+    <path d="M345-23l96-12v70l-96-12Z" fill="#562936" stroke="#efad70" stroke-width="4"/>
+    <path d="M361-26v-17m30 14v-17m29 14v-17M361 26v17m30-14v17m29-14v17" stroke="#ffc78d" stroke-width="11"/>
+    <path d="M-200-14h548m-548 6h548m-548 6h548m-548 6h548m-548 6h548m-548 6h548" stroke="#fff0ca" stroke-width="1.4"/>
+    <path d="M-200-34v68" stroke="#ffdfa2" stroke-width="5"/>
+  </g>
+  <path d="M539 510 814 161" stroke="#151329" stroke-width="13" fill="none"/>
+  <g transform="translate(813 162) rotate(-17)">
+    <rect x="-43" y="-13" width="152" height="27" rx="10" fill="#16162c"/>
+    <rect x="-84" y="-24" width="63" height="49" rx="24" fill="#806274" stroke="#23172f" stroke-width="5"/>
+    <path d="M-54-24v48" stroke="#281c30" stroke-width="5"/>
+    <path d="M-74-16q15-12 39 0m22 6H96" fill="none" stroke="#edb597" stroke-width="3"/>
+    <path d="M109 0q90 7 4 129T44 450" fill="none" stroke="#17162a" stroke-width="5"/>
+  </g>
+</svg>

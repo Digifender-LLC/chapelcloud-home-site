@@ -35,6 +35,11 @@ export const navGroups: NavGroup[] = [
         description: "Email, text, and announcements that actually land.",
       },
       {
+        label: "Chapel Play",
+        href: "/software/play",
+        description: "Coming to Mac · Worship slides and live presentation.",
+      },
+      {
         label: "Volunteer",
         href: "/software/volunteer",
         description: "Scheduling, check-in, and team coordination.",

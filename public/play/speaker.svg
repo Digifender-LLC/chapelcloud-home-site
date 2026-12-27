@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 510" width="1080" height="510">
+  <defs>
+    <linearGradient id="wall" x2=".45" y2="1">
+      <stop stop-color="#141938"/><stop offset=".6" stop-color="#594165"/><stop offset="1" stop-color="#ae6660"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffd68e" stop-opacity=".86"/><stop offset=".48" stop-color="#fc9665" stop-opacity=".35"/><stop offset="1" stop-color="#ed8064" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="jacket" x2=".7" y2="1">
+      <stop stop-color="#566386"/><stop offset=".6" stop-color="#273555"/><stop offset="1" stop-color="#10192f"/>
+    </linearGradient>
+    <linearGradient id="skin" x2=".85" y2=".4">
+      <stop stop-color="#ffca91"/><stop offset=".62" stop-color="#e69770"/><stop offset="1" stop-color="#bc625a"/>
+    </linearGradient>
+    <pattern id="panels" width="56" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 0v12" stroke="#101834" stroke-width="8" opacity=".24"/>
+    </pattern>
+    <g id="lamp">
+      <circle r="78" fill="url(#light)"/>
+      <circle r="10" fill="#ffe6b9"/>
+    </g>
+  </defs>
+  <rect width="1080" height="510" fill="url(#wall)"/>
+  <rect width="1080" height="510" fill="url(#panels)"/>
+  <path fill="#f6b19a" opacity=".09" d="M30 0h128l407 510H208ZM852 0h115L821 510H496Z"/>
+  <ellipse cx="287" cy="163" rx="226" ry="286" fill="url(#light)"/>
+  <path d="M287 35v263M209 114h156" stroke="#ffe1a8" stroke-width="23"/>
+  <path d="M287 35v263M209 114h156" stroke="#fff2cd" stroke-width="12"/>
+  <path d="M0 207Q493 27 1080 187" fill="none" stroke="#23223e" stroke-width="4"/>
+  <g fill="url(#light)">
+    <use href="#lamp" x="61" y="189"/><use href="#lamp" x="149" y="165"/>
+    <use href="#lamp" x="425" y="125"/><use href="#lamp" x="805" y="136"/>
+    <use href="#lamp" x="920" y="155"/><use href="#lamp" x="1020" y="176"/>
+  </g>
+  <!-- Speaker and open collar -->
+  <path d="M596 182v32l-85 38 104 136 126-131-77-50-5-60Z" fill="#b96355"/>
+  <path d="m583 205 34 46 52-51 61 56-80 159-100-10-28-149Z" fill="#efe1ce"/>
+  <path d="m585 206 32 45-27 27-31-52Zm83-8-51 53 38 24 38-55Z" fill="#fff4df"/>
+  <path d="M565 212q-85 26-104 62l-44 127h424l-38-122q-8-32-54-47l-65-24-66 145Z" fill="url(#jacket)"/>
+  <path d="m565 211-46 51 28 5-12 23 83 65Zm118-6 53 52-26 10 12 23-104 65Z" fill="#17233f"/>
+  <path d="M547 270l-11 20 82 65 104-65-13-20" stroke="#7b81a2" stroke-width="3" fill="none"/>
+  <path d="M704 306h60l-2-10-15-6Z" fill="#ecc8a5"/>
+  <!-- Face and hair -->
+  <path d="M559 116q-1-78 64-72 76-4 67 89-7 49-54 69-52 22-73-29Z" fill="url(#skin)"/>
+  <path d="M560 112q-20-28-5-47 6-34 55-40 57-11 79 26 28 8 11 68l-24 29-13-22-6-36q-31 11-71-3l-16 1Z" fill="#241e34"/>
+  <path d="M554 67q25-46 95-35-66-2-95 35Z" fill="#845563"/>
+  <path d="M669 126c22-29 39 8 15 28l-15 2Z" fill="#de8c6e"/>
+  <path d="M559 139q7 23 19 24 27-11 45 5 29-1 44-46l5 33q-4 37-45 53-56 22-65-28Z" fill="#402939"/>
+  <path d="M584 174q19 6 35 0-16 21-35 0" fill="#ffecd5"/>
+  <path d="M570 111q8-6 18-1m26-2q14-7 25 1" fill="none" stroke="#472539" stroke-width="6" stroke-linecap="round"/>
+  <path d="M597 121l-8 24 12 2" stroke="#b65f52" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <g fill="#251d33">
+    <ellipse cx="578" cy="125" rx="4" ry="6"/>
+    <ellipse cx="622" cy="124" rx="4" ry="6"/>
+  </g>
+  <!-- Lectern microphone and book -->
+  <path d="M400 368q-4-100 85-137l52-29" stroke="#15182c" stroke-width="10" fill="none"/>
+  <rect x="489" y="201" width="70" height="24" rx="12" transform="rotate(-28 524 213)" fill="#131523"/>
+  <path d="M468 303q84-10 152 21 61-30 156-23l12 50H460Z" fill="#fff0ca"/>
+  <path d="m453 323 167 17 166-21v34H453Z" fill="#813d39"/>
+  <path d="M337 333h566v177H337Z" fill="#513242"/>
+  <path d="M314 333h612" stroke="#c78862" stroke-width="14"/>
+</svg>
