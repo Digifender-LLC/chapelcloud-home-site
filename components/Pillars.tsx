@@ -6,7 +6,7 @@ import { navGroups } from "@/lib/nav";
 
 const pillarCopy: Record<string, string> = {
   software:
-    "Connect membership, giving, communications, and volunteers without duct-taping tools together.",
+    "Explore our plans for church management, giving, communication and volunteer scheduling.",
   hardware:
     "Specify, install, and support AV, networking, and workstations that fit real church spaces.",
   managed:

@@ -5,5 +5,5 @@ export const site = {
   email: "hello@chapel.cloud",
   tagline: "Technology care for churches — covering, clear, calm.",
   description:
-    "ChapelCloud equips growing congregations with software platforms, sanctuary hardware, and managed IT stewardship.",
+    "Explore ChapelCloud’s planned church software, sanctuary hardware and managed IT services for growing congregations.",
 } as const;

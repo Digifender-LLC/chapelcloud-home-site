@@ -20,7 +20,7 @@ export const softwareProducts: SoftwareProduct[] = [
     title: "Church Management",
     tagline: "People, membership, and pastoral care in one place.",
     overview:
-      "ChapelCloud ChMS keeps your congregation’s records clear and connected—so staff and pastors can find the right person, note, or group without hunting across spreadsheets. Households stay linked, pastoral care stays private, and check-in feeds the same source of truth your communications and volunteer teams already use.",
+      "We plan to connect membership, households, groups and check-in. Pastors could keep care notes private while volunteer teams use the same directory to schedule people.",
     features: [
       {
         title: "Households & membership",
@@ -54,7 +54,7 @@ export const softwareProducts: SoftwareProduct[] = [
       },
       {
         title: "Small-group season kickoff",
-        body: "Leaders pull rosters from the same people database Giving and Volunteer already trust—no re-keying emails before launch week.",
+        body: "Leaders pull rosters from the same people database Giving and Volunteer would share—no re-keying emails before launch week.",
       },
       {
         title: "Membership milestone reviews",
@@ -71,7 +71,7 @@ export const softwareProducts: SoftwareProduct[] = [
     title: "Giving",
     tagline: "Online & recurring gifts with clear reporting.",
     overview:
-      "Make generosity simple for your congregation and transparent for your finance team. Online giving, recurring gifts, fund designations, and donor statements live in one flow—so Sunday generosity doesn’t become Monday spreadsheet archaeology for the treasurer.",
+      "We plan to bring one-time and recurring gifts, fund designations and donor statements together so the treasurer can reconcile giving in one place.",
     features: [
       {
         title: "One-time & recurring gifts",
@@ -122,7 +122,7 @@ export const softwareProducts: SoftwareProduct[] = [
     title: "Communications",
     tagline: "Email, text, and announcements that actually land.",
     overview:
-      "Reach the right people with the right message—Sunday reminders, weather cancellations, campus updates, or a pastoral note to a specific group. Segments come from your Church Management data, so you’re not maintaining a ghost list in a separate email tool.",
+      "We plan to let staff send weather updates, Sunday reminders and group messages by email or text using the church directory.",
     features: [
       {
         title: "Email & SMS campaigns",
@@ -173,7 +173,7 @@ export const softwareProducts: SoftwareProduct[] = [
     title: "Volunteer",
     tagline: "Scheduling, check-in, and team coordination.",
     overview:
-      "Fill serving teams with less last-minute scrambling. Schedule roles, confirm volunteers, remind them before Sunday, and check teams in on serving mornings—all tied to the same people records as Church Management and Communications.",
+      "We plan to connect scheduling, confirmations, reminders and Sunday check-in to the same directory used by Church Management and Communications.",
     features: [
       {
         title: "Role-based schedules",

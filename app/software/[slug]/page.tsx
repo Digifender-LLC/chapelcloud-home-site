@@ -22,9 +22,13 @@ export async function generateMetadata({
   if (!product) {
     return { title: "Software — ChapelCloud" };
   }
+  const title = `${product.title} — Planned software`;
+  const description = `Planned product. ${product.metaDescription}`;
   return {
-    title: `${product.title} — ChapelCloud Software`,
-    description: product.metaDescription,
+    title,
+    description,
+    openGraph: { title, description, url: `/software/${slug}`, images: ["/og.svg"] },
+    twitter: { card: "summary_large_image", title, description, images: ["/og.svg"] },
   };
 }
 

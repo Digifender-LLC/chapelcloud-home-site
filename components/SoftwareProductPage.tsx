@@ -33,7 +33,7 @@ export function SoftwareProductPage({ product }: { product: SoftwareProduct }) {
         <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 sm:px-8 sm:py-24 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:items-end">
           <div>
             <p className="font-display text-sm font-semibold uppercase tracking-[0.14em] text-steel">
-              Software
+              Planned software
             </p>
             <h1 className="mt-4 font-display text-4xl font-semibold tracking-tight text-ink sm:text-5xl lg:text-[3.25rem] lg:leading-[1.1]">
               {product.title}
@@ -46,7 +46,7 @@ export function SoftwareProductPage({ product }: { product: SoftwareProduct }) {
                 href="/#contact"
                 className="inline-flex rounded-md bg-presence px-5 py-3 text-base font-semibold text-white transition hover:bg-presence-deep"
               >
-                Book a consult
+                Discuss your needs
               </Link>
               <Link
                 href="#workflows"
@@ -72,10 +72,10 @@ export function SoftwareProductPage({ product }: { product: SoftwareProduct }) {
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24">
           <div className="max-w-xl">
             <h2 className="font-display text-3xl font-semibold tracking-tight text-ink">
-              Modules
+              Planned features
             </h2>
             <p className="mt-3 text-lg text-ink-muted">
-              What teams use day to day—without bolting on five extra tools.
+              These features are on our roadmap. This product is not yet available.
             </p>
           </div>
           <ol className="mt-14 divide-y divide-mist/80 border-y border-mist/80">
@@ -108,10 +108,10 @@ export function SoftwareProductPage({ product }: { product: SoftwareProduct }) {
       >
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24">
           <h2 className="font-display text-3xl font-semibold tracking-tight text-ink">
-            How teams use it
+            How teams could use it
           </h2>
           <p className="mt-3 max-w-xl text-lg text-ink-muted">
-            Real ministry rhythms—not feature checklists.
+            Examples of the workflows we’re designing for churches.
           </p>
           <ul className="mt-14 grid gap-12 md:grid-cols-3 md:gap-8">
             {product.workflows.map((flow, i) => (
@@ -143,10 +143,10 @@ export function SoftwareProductPage({ product }: { product: SoftwareProduct }) {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <h2 className="font-display text-2xl font-semibold tracking-tight text-ink">
-                Related software
+                Other planned software
               </h2>
               <p className="mt-2 text-base text-ink-muted">
-                ChapelCloud platforms work better together.
+                Explore how the proposed products would work together.
               </p>
             </div>
           </div>
