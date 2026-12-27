@@ -33,7 +33,7 @@ Use [GitHub pull requests](https://github.com/Digifender-LLC/chapelcloud-home-si
 1. Review the PR and wait for **Check** and **Secret scan**. PRs have no production access.
 2. Merge. On GitHub `main`, the [CI workflow](.github/workflows/ci.yml) runs both checks again. **Publish chapel.cloud** verifies the current GitHub head and forwards that exact commit by fast-forward to `sites/chapelcloud-home-site` on Cloudflare Artifacts, branch `github-main`. Treat this branch as a read-only mirror.
 3. Digifender LLC Workers Builds runs lint and the OpenNext build and deploy commands on that branch. The production Worker is `home-site` with the custom domain [chapel.cloud](https://chapel.cloud/). The previous Artifacts `main` branch and the similarly named Worker in another account are outside this path.
-4. Check the **Publish chapel.cloud** job on the merged SHA in [Actions](https://github.com/Digifender-LLC/chapelcloud-home-site/actions/workflows/ci.yml). It verifies the live homepage's `chapel-release` meta tag, populated from `WORKERS_CI_COMMIT_SHA` by Workers Builds. Then smoke-test the affected public pages. A green PR or an upload alone is insufficient.
+4. Check the **Publish chapel.cloud** job on the merged SHA in [Actions](https://github.com/Digifender-LLC/chapelcloud-home-site/actions/workflows/ci.yml). It verifies the live homepage's `chapel-release` meta tag, embedded by Next.js from `WORKERS_CI_COMMIT_SHA` or the checked-out Git revision so it also survives rendering in the Worker. Then smoke-test the affected public pages. A green PR or an upload alone is insufficient.
 
 ### Check the live release
 

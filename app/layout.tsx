@@ -18,9 +18,9 @@ const sourceSans = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
-  // Workers Builds sets this at build time. CI checks the public hostname after publishing.
-  other: process.env.WORKERS_CI_COMMIT_SHA
-    ? { "chapel-release": process.env.WORKERS_CI_COMMIT_SHA }
+  // Next config embeds the build revision. CI checks the public hostname after publishing.
+  other: process.env.CHAPEL_RELEASE
+    ? { "chapel-release": process.env.CHAPEL_RELEASE }
     : {},
   metadataBase: new URL(site.url),
   title: {

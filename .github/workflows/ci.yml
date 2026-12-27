@@ -25,6 +25,9 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run build
+      - name: Check the rendered release revision
+        run: |
+          grep -Fq "name=\"chapel-release\" content=\"$GITHUB_SHA\"" .next/server/app/index.html
 
   secrets:
     name: Secret scan
