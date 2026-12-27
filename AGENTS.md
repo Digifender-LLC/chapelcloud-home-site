@@ -25,9 +25,10 @@ When delegating to subagents, route work based on task complexity and requiremen
 
 ## Deployment
 
-Merging to `main` deploys this repository to Cloudflare automatically through Cloudflare Workers Builds (Worker `home-site`). Do not deploy by hand.
+The sole release source is `Digifender-LLC/chapelcloud-home-site` on GitHub. Every merge into `main` publishes to [chapel.cloud](https://chapel.cloud/) after CI succeeds. Treat a merge as a production release. Follow the [release guide](README.md#deployment) and preserve the production routing settings in `wrangler.jsonc`.
 
-- To ship a change: open a PR, merge it to `main`. Cloudflare then runs the build command `npm run lint` and, only if it passes, `npx opennextjs-cloudflare build && npx opennextjs-cloudflare deploy`. A failing build deploys nothing.
-- Never run `wrangler deploy`, `wrangler versions deploy`, `opennextjs-cloudflare deploy`, `wrangler d1 migrations apply --remote`, or any other command that changes production. You do not need a Cloudflare API token and should not look for one.
-- Check the result on the commit's Workers Builds check in GitHub. If the build failed, fix it with another PR; do not deploy around it.
-- The build only has this repository. Files outside the repo, gitignored files and local secrets are not available to it.
+- Open a PR, review the diff and check **Check** and **Secret scan**. The production job only runs for pushes to `main`.
+- After merging, verify **Publish chapel.cloud** on the merged commit. That job forwards the same SHA to the managed Artifacts branch `github-main`. Digifender LLC Workers Builds compiles and deploys `home-site`. The job finishes by checking the live homepage's `chapel-release` metadata against the GitHub SHA.
+- Use the Digifender LLC Worker with the `chapel.cloud` custom domain for build status. The same-named Worker in the other account is retired from automatic releases. The former Artifacts `main` branch is historical.
+- Never push directly to Artifacts, force-update a ref, run a manual deployment, or change production data as a release workaround. Keep publishing credentials out of PRs, logs and source. Review failures in the [runbook](README.md#release-recovery).
+- This checkout contains only the public website. The hymn catalog, theme API and account service have separate release paths.
