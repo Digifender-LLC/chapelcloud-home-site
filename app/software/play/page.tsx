@@ -6,7 +6,7 @@ import { ServiceOrderDemo } from "./ServiceOrderDemo";
 
 const title = "Chapel Play — Worship presentation for Mac";
 const description =
-  "Explore Chapel Play for Mac. Try the worship presentation demo and see how free slide preparation, offline playback and optional church planning fit together.";
+  "Preview Chapel Play for Mac. See offline presentation and portable service files in development, plus plans for cloud sync and mobile control.";
 const image = "/play/dusk.webp";
 
 export const metadata: Metadata = {
@@ -28,7 +28,7 @@ const features = [
   {
     title: "Bring your existing songs",
     icon: "M4 5h7l2 3h7v12H4z M12 10v7m-3-3 3 3 3-3",
-    text: "Import a Planning Center Services plan or pick individual arrangements in Chapel Editor. Fill gaps with authorized SongSelect text files, OpenLyrics, OpenSong or ChordPro. Review the repeats before Sunday.",
+    text: "Planned imports include Planning Center Services plans, SongSelect text files, OpenLyrics, OpenSong and ChordPro. You’ll be able to check arrangements and repeats in Editor before Sunday.",
   },
   {
     title: "Find a reading on the spot",
@@ -38,12 +38,12 @@ const features = [
   {
     title: "Give musicians their own charts",
     icon: "M9 17V5l12-2v12M9 17a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm12-2a3 3 0 1 1-6 0 3 3 0 0 1 6 0ZM9 9l12-2",
-    text: "Use one arrangement for projected lyrics and printable chord charts. Transpose a guitarist’s chart for a capo while the band keeps the same key. We’re also working toward a searchable offline library of public-domain hymns.",
+    text: "We plan to turn the same arrangement into projected lyrics and printable chord charts. Guitarists could choose a capo position without changing the band’s key. Offline hymn discovery is also planned.",
   },
   {
     title: "Fill in the missing parts",
     icon: "M5 3v4m0 4v10M12 3v11m0 4v3m7-18v6m0 4v8M3 7h4v4H3zM10 14h4v4h-4zM17 9h4v4h-4z",
-    text: "Add a piano part or a backing stem when a musician is away. We’re planning MIDI playback and separate audio channels for instruments, click and spoken cues. Your sound engineer can mix the room and keep the guide in the band’s monitors.",
+    text: "Planned MIDI and backing track playback would let your sound engineer send a piano part to the room while keeping click and spoken cues in the band’s monitors.",
   },
 ];
 
@@ -54,7 +54,7 @@ const questions = [
   },
   {
     title: "Can our church use Play offline?",
-    answer: "Yes. You can rehearse and present a saved service offline. We’re building a portable service file so you can transfer slides and media from Chapel Editor without a cloud account. Connected imports, automatic sync and iPad control need internet access.",
+    answer: "The Mac development build has demonstrated offline playback. Editor can export a portable service file with its media, and Play can open it without a cloud account. Automatic delivery between computers and iPad control are planned connected features.",
   },
   {
     title: "Will I need a subscription?",
@@ -62,7 +62,7 @@ const questions = [
   },
   {
     title: "Does every screen need a license?",
-    answer: "Only the presenting Mac needs a license. One Mac can drive multiple outputs. The planned Chapel Link will also let paired devices such as Apple TVs receive their own views over the local network. For larger venues, Chapel Render is planned to handle a group of outputs on a second Mac.",
+    answer: "No. One Play license covers a presenting Mac and all its ordinary outputs, with no per-screen charge. A Mac dedicated to the planned Chapel Render app will need its own perpetual Render license. Render-only Macs won’t count toward the Play owner discount.",
   },
   {
     title: "Who can control slides from an iPad?",
@@ -100,7 +100,7 @@ export default function PlayPage() {
           Chapel Play
         </h1>
         <p className="mx-auto mt-2 max-w-xl text-lg leading-snug text-balance text-white drop-shadow-md sm:text-2xl">
-          Worship presentation for Mac. See the same service from the pews, the stage and a phone at home.
+          Preview a service from the pews, the stage and a phone at home in this simulated demo.
         </p>
         <OutputDemo />
       </section>
@@ -118,7 +118,7 @@ export default function PlayPage() {
             <div className="border-l-2 border-witness pl-5">
               <h3 className="font-display text-2xl font-semibold text-presence">Chapel Editor</h3>
               <p className="mt-2 text-lg leading-relaxed text-ink-muted">
-                Free for everyone preparing the service. Set the words, backdrops and private notes.
+                Planned as a free app for everyone preparing the service. Set the words, backdrops and private notes.
                 Place song credits separately for the room and broadcast. Give the last chorus a
                 different ending without changing the first.
               </p>
@@ -135,7 +135,8 @@ export default function PlayPage() {
           <p className="mt-10 rounded-xl bg-mist/80 px-6 py-5 text-lg leading-relaxed text-presence-deep">
             <strong>One license per presenting Mac.</strong> We plan to offer a perpetual
             license for the major version you buy, or include Play with ChapelCloud.
-            Preparing on extra Macs and connecting more screens won’t add presenter seats.
+            Extra preparation Macs and additional screens won’t add presenter seats.
+            A dedicated Chapel Render Mac will require a separate perpetual license.
           </p>
         </div>
       </section>
@@ -151,9 +152,9 @@ export default function PlayPage() {
             </h2>
             <div className="mt-5 space-y-5 text-lg leading-relaxed text-mist">
               <p>
-                On Friday, the pastor drops a Keynote deck into Sunday’s plan in Chapel Editor.
-                ChapelCloud delivers the reviewed slides and media automatically. The pastor
-                sees when the sanctuary Mac has the complete service ready offline.
+                We’re planning a workflow where the pastor can drop a Keynote deck into Sunday’s plan.
+                ChapelCloud would deliver the reviewed slides and media, then confirm when the
+                sanctuary Mac has the complete service ready offline.
               </p>
               <p>
                 If slide 12 changes after rehearsal, the operator can review the update

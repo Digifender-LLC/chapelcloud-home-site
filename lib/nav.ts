@@ -17,20 +17,20 @@ export const navGroups: NavGroup[] = [
     id: "software",
     label: "Software",
     href: "/#software",
-    blurb: "Platforms that keep ministry running smoothly.",
+    blurb: "Explore our planned software for churches.",
     links: [
       {
-        label: "Church Management",
+        label: "Church Management (planned)",
         href: "/software/church-management",
         description: "People, membership, and pastoral care in one place.",
       },
       {
-        label: "Giving",
+        label: "Giving (planned)",
         href: "/software/giving",
         description: "Online & recurring gifts with clear reporting.",
       },
       {
-        label: "Communications",
+        label: "Communications (planned)",
         href: "/software/communications",
         description: "Email, text, and announcements that actually land.",
       },
@@ -40,7 +40,7 @@ export const navGroups: NavGroup[] = [
         description: "Coming to Mac · Worship slides and live presentation.",
       },
       {
-        label: "Volunteer",
+        label: "Volunteer (planned)",
         href: "/software/volunteer",
         description: "Scheduling, check-in, and team coordination.",
       },
