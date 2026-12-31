@@ -60,16 +60,16 @@ export function Footer() {
         <div className="mt-12 border-t border-mist/70 pt-8 text-sm text-ink-muted">
           <nav aria-label="Legal" className="flex flex-wrap gap-x-5 gap-y-2">
             <a href="https://digifender.com/legal/chapelcloud/terms" className="hover:text-ink">
-              Draft terms
+              Terms
             </a>
             <a href="https://digifender.com/legal/chapelcloud/privacy" className="hover:text-ink">
-              Draft privacy policy
+              Privacy policy
             </a>
             <a href="https://digifender.com/legal/chapelcloud/cookies" className="hover:text-ink">
-              Draft cookie notice
+              Cookie notice
             </a>
             <a href="https://digifender.com/legal/chapelcloud" className="hover:text-ink">
-              All draft policies
+              All policies
             </a>
             <a href="mailto:legal@digifender.com" className="hover:text-ink">
               Legal contact
