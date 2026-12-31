@@ -80,6 +80,9 @@ export function Footer() {
             <p>
               A <a href="https://digifender.com/" className="font-medium text-ink hover:underline">Digifender</a> product.
             </p>
+            <a href="https://openhost.pro" className="inline-flex min-h-11 items-center">
+              <Image src="/powered-by-openhost.svg" alt="Powered by OpenHost" width={213} height={22} unoptimized />
+            </a>
           </div>
         </div>
       </div>
